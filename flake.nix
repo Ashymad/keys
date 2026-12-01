@@ -16,7 +16,7 @@
         downloadToTemp = true;
         postFetch = ''sort < "$downloadedFile" > "$out"'';
 
-        hash = "sha256-g5Gjrsah6EArtJIMVcCb+/Hb7CAjyToBmXlFx+yNpQ8=";
+        hash = "sha256-oI/L6o7IurnwmCGNfpO+eOr9hE6Ml3jMwsOmgkBW0aM=";
       };
       default = self.packages.${system}.authorizedKeys;
     });
